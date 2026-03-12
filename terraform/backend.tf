@@ -1,9 +1,7 @@
 terraform {
   backend "s3" {
-    bucket = "sandip-demo-tfstate-bucket"
+    bucket = "shubodey-eks-tfstate-bucket"
     key    = "eks/terraform.tfstate"
-    region = "us-west-2"
+    region = "eu-west-2"
   }
 }
-
-
